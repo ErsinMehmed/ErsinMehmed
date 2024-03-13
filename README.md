@@ -14,7 +14,7 @@
 </div>  
 
 ### Glad to see you here!  
-I am currently a student at University of Economics Varna and I working at MyPos. I love learning new stuff. I learn fast about new technologies.
+I am currently working at MyPos. I love learning new things related to programming. I learn fast about new technologies.
   
 <br/>  
 
@@ -37,11 +37,13 @@ I am currently a student at University of Economics Varna and I working at MyPos
 <img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" />
 <img src="https://seeklogo.com/images/N/next-js-logo-7929BCD36F-seeklogo.com.png" alt="Next.js" height="50" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React.js" height="50" />  
+<img src="https://mobx.js.org/assets/mobx.png" alt="MobX" height="50" />  
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg" alt="Vue.js" height="50" />
 <img src="https://cdn.icon-icons.com/icons2/2699/PNG/512/jquery_logo_icon_167804.png" alt="jQuery" height="50" />
 <img src="https://seeklogo.com/images/N/nodejs-logo-FBE122E377-seeklogo.com.png" alt="Node.js" height="50" />
 <img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" />  
 <img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" />  
+<img src="https://cdn.worldvectorlogo.com/logos/framer-motion.svg" alt="FramerMotion" height="50" />  
 <img src="https://tailwindcss.com/_next/static/media/tailwindcss-mark.3c5441fc7a190fb1800d4a5c7f07ba4b1345a9c8.svg" alt="Tailwind" height="50" />  
 <img src="https://seeklogo.com/images/B/bootstrap-logo-3C30FB2A16-seeklogo.com.png" alt="Bootstrap" height="50" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg"  alt="MongoDB" height="50" />  
