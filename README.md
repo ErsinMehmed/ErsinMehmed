@@ -14,7 +14,7 @@
 </div>  
 
 ### Glad to see you here!  
-I am currently working at MyPos. I love learning new things related to programming. I learn fast about new technologies.
+I am currently working at MyPos. I love learning new things related with programming. I learn fast about new technologies.
   
 <br/>  
 
