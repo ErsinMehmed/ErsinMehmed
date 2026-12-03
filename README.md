@@ -16,17 +16,17 @@
 
 ## 🧑‍💻 About me
 
-I'm a full-stack engineer who has spent the last few years building **payment platforms, merchant tools and AI-powered products** used in production. I work across the whole stack — database design, back-end services and APIs, and fast, accessible front-ends — and I care a lot about clean architecture, tests and the small details.
+I'm a full-stack engineer who has spent the last few years building **payment platforms, merchant tools and AI-powered products** used in production. I work across the whole stack - database design, back-end services and APIs, and fast, accessible front-ends - and I care a lot about clean architecture, tests and the small details.
 
-- 🤖 **Right now:** building a production **LLM-powered assistant for the banking sector** — multi-agent orchestration, tool calling, streaming responses and real-time voice.
+- 🤖 **Right now:** building a production **LLM-powered assistant for the banking sector** - multi-agent orchestration, tool calling, streaming responses and real-time voice.
 - 💳 **Before that:** 3 years at **myPOS** on the Merchant Platform and the Partner Portal (PHP/Symfony, React, Next.js).
-- 🏆 **1st place** out of 24 entries in myPOS's internal AI innovation contest (2026) for *AutoPilot* — an end-to-end automation of developers' day-to-day workflow, built with Claude Code.
-- 🛍️ **On the side:** running and developing [**Soko Beauty**](https://sokobeauty.bg) — an online store for authentic Korean skincare.
+- 🏆 **1st place** out of 24 entries in myPOS's internal AI innovation contest (2026) for *AutoPilot* - an end-to-end automation of developers' day-to-day workflow, built with Claude Code.
+- 🛍️ **On the side:** running and developing [**Soko Beauty**](https://sokobeauty.bg) - an online store for authentic Korean skincare.
 - 🌱 **Learning:** agentic AI systems, Go, and production-grade LLM evaluation.
 - 💬 **Ask me about:** payments, Laravel / Symfony, React / Next.js, AI agents and developer automation.
-- ⚡ **Fun fact:** I have a passion for precision — every detail gets polished, down to the smallest one.
+- ⚡ **Fun fact:** I have a passion for precision - every detail gets polished, down to the smallest one.
 
-> 💡 Recruiter? My portfolio has an **"Ask my CV"** AI assistant that answers questions about my experience — [try it here](https://ersin-mehmed.netlify.app).
+> 💡 Recruiter? My portfolio has an **"Ask my CV"** AI assistant that answers questions about my experience - [try it here](https://ersin-mehmed.netlify.app).
 
 ---
 
@@ -74,7 +74,7 @@ I'm a full-stack engineer who has spent the last few years building **payment pl
 |---|---|---|
 | 💳 [**MerchantFlow**](https://github.com/ErsinMehmed/merchant-flow) | A small payments platform: Nova admin, a Go merchant API and a React merchant portal on one shared MySQL schema. Role-based access, charge ledger rules (capture, partial refunds, void), idempotency keys, shared PHP/Go contract tests, ~22k seeded charges in 4 currencies. | Laravel 12 · Apiato · Nova · Go · React 19 · TypeScript · AG Grid · MySQL · Docker · GitHub Actions |
 | 📦 [**Management System**](https://github.com/ErsinMehmed/management-system-next) | Order, inventory and sales management for a distribution business: seller commissions, stock, expenses, revenue dashboards, real-time updates, push notifications, maps and AI features. Roles: Super Admin, Admin, Seller. | Next.js · MongoDB · NextAuth · MobX · HeroUI · Pusher · Firebase · Groq AI SDK · Zod |
-| 📱 [**Management System — Mobile**](https://github.com/ErsinMehmed/management-system-mobile) | The companion iOS / Android app for the management system, with secure login, live updates and push notifications. | React Native · Expo Router · TypeScript · NativeWind · Zustand · Pusher |
+| 📱 [**Management System - Mobile**](https://github.com/ErsinMehmed/management-system-mobile) | The companion iOS / Android app for the management system, with secure login, live updates and push notifications. | React Native · Expo Router · TypeScript · NativeWind · Zustand · Pusher |
 | 🌐 [**Portfolio**](https://github.com/ErsinMehmed/react-portfolio) · [live](https://ersin-mehmed.netlify.app) | Bilingual (EN/BG) portfolio with case studies, a command palette and an **"Ask my CV" AI assistant** running in a serverless function. CI runs lint, tests, build and a Lighthouse budget. | React 18 · TypeScript · Vite · Tailwind · Framer Motion · Netlify Functions · Vitest · Playwright |
 | 💼 [**Job Portal**](https://github.com/ErsinMehmed/job-portal) | Connects employers and job seekers: filtered listings, applications with CV and cover letter, messaging and ratings. | Next.js · MongoDB · NextAuth · MobX · NextUI · ApexCharts |
 | 📅 [**Appointment System**](https://github.com/ErsinMehmed/appointmet-system) | Scheduling and managing appointments and meetings with filtering for individuals and teams. | Symfony · React · MobX · MySQL · Bootstrap |
@@ -86,20 +86,20 @@ I'm a full-stack engineer who has spent the last few years building **payment pl
 
 | Project | Stack |
 |---|---|
-| [Laravel Blog](https://github.com/ErsinMehmed/laravel-blog) — posts with full CRUD and user profiles | Laravel · MySQL · Bootstrap |
-| [Workflow System](https://github.com/ErsinMehmed/workflow-system) — service requests → admin panel → team tasks on tablets | PHP · MySQL · jQuery · Tailwind |
-| [Vue Portfolio](https://github.com/ErsinMehmed/vue-portfolio) — earlier version of my portfolio | Vue.js · Tailwind |
-| [Work Process Management](https://github.com/ErsinMehmed/management-system) — products and staff management desktop app | C# · SQL |
-| [Pizzeria Management](https://github.com/ErsinMehmed/managament-system) — products, stock and usage reports | Java · SQLite |
+| [Laravel Blog](https://github.com/ErsinMehmed/laravel-blog) - posts with full CRUD and user profiles | Laravel · MySQL · Bootstrap |
+| [Workflow System](https://github.com/ErsinMehmed/workflow-system) - service requests → admin panel → team tasks on tablets | PHP · MySQL · jQuery · Tailwind |
+| [Vue Portfolio](https://github.com/ErsinMehmed/vue-portfolio) - earlier version of my portfolio | Vue.js · Tailwind |
+| [Work Process Management](https://github.com/ErsinMehmed/management-system) - products and staff management desktop app | C# · SQL |
+| [Pizzeria Management](https://github.com/ErsinMehmed/managament-system) - products, stock and usage reports | Java · SQLite |
 
 </details>
 
 ### 🏢 Production work (private code)
 
-- **myPOS Merchant Platform** — public website and merchant account area: online stores, invoicing and tracking of incoming funds from POS terminals. *PHP · Symfony · Twig · React · MobX · TypeScript · MySQL · Redis*
-- **[myPOS Partner Portal](https://partners.mypos.com/en)** — for companies building payment solutions on myPOS: integrations, merchants, online stores and POS devices across countries, analytics on multi-currency volumes, sandbox and API docs. *Next.js · React · TypeScript · Shadcn UI · MongoDB · Redis*
-- **[Soko Beauty](https://sokobeauty.bg)** — e-commerce store for Korean skincare with card and cash-on-delivery checkout. *Next.js · TypeScript · Tailwind · Shadcn UI · PostgreSQL · Redis · Stripe*
-- **Car marketplace** and **property valuation marketplace** (James IT) — anonymous appraiser bidding, payments and automated communication, multi-language. *Laravel · Vue.js · Inertia.js · MySQL · Tailwind*
+- **myPOS Merchant Platform** - public website and merchant account area: online stores, invoicing and tracking of incoming funds from POS terminals. *PHP · Symfony · Twig · React · MobX · TypeScript · MySQL · Redis*
+- **[myPOS Partner Portal](https://partners.mypos.com/en)** - for companies building payment solutions on myPOS: integrations, merchants, online stores and POS devices across countries, analytics on multi-currency volumes, sandbox and API docs. *Next.js · React · TypeScript · Shadcn UI · MongoDB · Redis*
+- **[Soko Beauty](https://sokobeauty.bg)** - e-commerce store for Korean skincare with card and cash-on-delivery checkout. *Next.js · TypeScript · Tailwind · Shadcn UI · PostgreSQL · Redis · Stripe*
+- **Car marketplace** and **property valuation marketplace** (James IT) - anonymous appraiser bidding, payments and automated communication, multi-language. *Laravel · Vue.js · Inertia.js · MySQL · Tailwind*
 
 ---
 
@@ -107,22 +107,22 @@ I'm a full-stack engineer who has spent the last few years building **payment pl
 
 | Period | Role | Company |
 |---|---|---|
-| 2026 — now | Full-Stack & AI Engineer — LLM assistant for the banking sector | — |
-| 07.2023 — 07.2026 | Back-end Web Developer | myPOS Technologies |
-| 10.2021 — 06.2023 | Full-Stack Web Developer | James IT Services |
-| 02.2021 — 06.2021 | IT Support & Consultant | ENERGO PRO |
+| 2026 - now | Full-Stack & AI Engineer - LLM assistant for the banking sector | - |
+| 07.2023 - 07.2026 | Back-end Web Developer | myPOS Technologies |
+| 10.2021 - 06.2023 | Full-Stack Web Developer | James IT Services |
+| 02.2021 - 06.2021 | IT Support & Consultant | ENERGO PRO |
 
 ## 🎓 Education
 
-- **MSc, Mobile and Web Technologies** — University of Economics – Varna *(2023 — 2024)*
-- **BSc, Business Information Systems** — University of Economics – Varna *(2018 — 2022)*
+- **MSc, Mobile and Web Technologies** - University of Economics - Varna *(2023 - 2024)*
+- **BSc, Business Information Systems** - University of Economics - Varna *(2018 - 2022)*
 
 ## 🏆 Awards & certificates
 
-- 🥇 **1st place — myPOS AI Innovation Contest (2026)**, 24 company-wide entries — *AutoPilot*, built with Claude Code
-- 🏅 **CRAICT Award**, University of Economics – Varna (2023)
-- 🥇 **1st place — Student Activity Review (2022)**, Department of Informatics
-- 📄 **Scientific publication** — "Development of web platforms", Student Scientific Conference, UE-Varna (2022)
+- 🥇 **1st place - myPOS AI Innovation Contest (2026)**, 24 company-wide entries - *AutoPilot*, built with Claude Code
+- 🏅 **CRAICT Award**, University of Economics - Varna (2023)
+- 🥇 **1st place - Student Activity Review (2022)**, Department of Informatics
+- 📄 **Scientific publication** - "Development of web platforms", Student Scientific Conference, UE-Varna (2022)
 - ☁️ Microsoft Azure Cloud Fundamentals &nbsp;·&nbsp; 🧭 Scaled Agile (SAFe) &nbsp;·&nbsp; 🎓 IT Master Class 9 & 10
 
 ---
@@ -156,6 +156,6 @@ I'm a full-stack engineer who has spent the last few years building **payment pl
 
 <div align="center">
 
-**Open to interesting projects and collaborations — feel free to reach out!** 🤝
+**Open to interesting projects and collaborations - feel free to reach out!** 🤝
 
 </div>
